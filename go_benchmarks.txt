@@ -1,0 +1,9 @@
+goos: darwin
+goarch: amd64
+pkg: bootstrap-stats
+cpu: Intel(R) Core(TM) i5-8259U CPU @ 2.30GHz
+BenchmarkBootstrapSimulation-8   	       2	 544582217 ns/op	128425000 B/op	   81212 allocs/op
+BenchmarkBootstrapSampling-8     	  456028	      2481 ns/op	     896 B/op	       1 allocs/op
+BenchmarkMedianCalculation-8     	   23936	     50268 ns/op	    8192 B/op	       1 allocs/op
+PASS
+ok  	bootstrap-stats	5.016s

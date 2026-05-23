@@ -1,0 +1,34 @@
+
+Running study with 100 bootstrap samples
+
+Study conditions:
+  Population mean: 100 SD: 10
+
+Estimated standard errors using 100 bootstrap samples
+
+Samples of size n = 25
+  SE Mean from Central Limit Theorem: 2.00
+  SE Mean from Samples: 2.21
+  SE Mean from Bootstrap Samples: 2.26
+  SE Median from Bootstrap Samples: 2.51
+
+Samples of size n = 100
+  SE Mean from Central Limit Theorem: 1.00
+  SE Mean from Samples: 1.12
+  SE Mean from Bootstrap Samples: 1.13
+  SE Median from Bootstrap Samples: 1.25
+
+Samples of size n = 225
+  SE Mean from Central Limit Theorem: 0.67
+  SE Mean from Samples: 0.65
+  SE Mean from Bootstrap Samples: 0.67
+  SE Median from Bootstrap Samples: 0.78
+
+Samples of size n = 400
+  SE Mean from Central Limit Theorem: 0.50
+  SE Mean from Samples: 0.46
+  SE Mean from Bootstrap Samples: 0.47
+  SE Median from Bootstrap Samples: 0.61
+
+----- Run Complete -----
+Total execution time: 555.647763ms
